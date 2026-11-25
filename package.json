@@ -1,0 +1,45 @@
+{
+  "name": "glacier",
+  "version": "0.1.0",
+  "description": "Glacier — Node.js collaborative real-time drawing & painting studio",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "glacier-server": "src/server/main.js"
+  },
+  "scripts": {
+    "start": "node src/server/main.js",
+    "dev": "node --watch src/server/main.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@glass-sdk/liquid-glass": "^0.0.2",
+    "@msgpack/msgpack": "^3.0.0",
+    "clsx": "^2.1.1",
+    "jpeg-js": "^0.4.4",
+    "lucide-react": "^1.80.0",
+    "lz4js": "^0.2.0",
+    "pngjs": "^7.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hot-toast": "^2.6.1",
+    "tailwind-merge": "^3.7.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.1",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}
