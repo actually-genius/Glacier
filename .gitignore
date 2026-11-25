@@ -1,6 +1,7 @@
 node_modules/
 data/
 legacy/
+.agents/
 /target
 **/*.rs.bk
 .DS_Store
