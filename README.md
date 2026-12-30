@@ -2,6 +2,21 @@
 
 Glacier is a real-time collaborative drawing and painting web studio built with Node.js, React, and WebSockets for artists and teams sketching on shared canvases.
 
+## 🖼️ Previews
+
+| Studio Canvas & Brushes | Shared Canvases Home |
+| :---: | :---: |
+| ![Studio Canvas](docs/02-studio-canvas-drawing.png) | ![Boards List](docs/05-home-boards-list.png) |
+| **Layer Filters** | **Device Settings & Themes** |
+| ![Layer Filters](docs/03-layer-filters.png) | ![Device Themes](docs/04-theme-settings.png) |
+
+<details>
+<summary>Landing gallery view</summary>
+
+![Home Gallery](docs/01-home-gallery.png)
+
+</details>
+
 ## ✨ Features
 
 - 🎨 **Collaborative Studio:** Multi-user drawing over HTTP and WebSockets (JSON or MessagePack) with live cursors, room chat, flood fill, shape tools, `Move` tool, draggable HSV color wheel, and 5 device-level themes.
